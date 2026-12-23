@@ -755,13 +755,12 @@ footer a {
 
 }
 
-/* FOTOGRAFÍA DE PRESENTACIÓN */
+/* FOTOGRAFÍA DE PERFIL */
 
 .hero-art {
     width: 100%;
     min-height: 440px;
     overflow: hidden;
-    position: relative;
 }
 
 .foto-perfil {
@@ -773,14 +772,11 @@ footer a {
     object-position: center;
 }
 
-/* ADAPTACIÓN A CELULARES */
+/* CELULARES */
 
 @media (max-width: 700px) {
 
-    .hero-art {
-        min-height: 320px;
-    }
-
+    .hero-art,
     .foto-perfil {
         min-height: 320px;
     }
