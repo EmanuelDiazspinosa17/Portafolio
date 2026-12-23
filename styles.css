@@ -615,19 +615,56 @@ footer a {
    ========================================== */
 
 #perfil .grid.two {
-
     display: grid;
-
-    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);;
-
-    gap: 20px;
-
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 24px;
     width: 100%;
-    max-width: 100%;
-
-    box-sizing: border-box;
-
+    max-width: none;
+    align-items: stretch;
 }
+
+#perfil .grid.two > .card {
+    min-width: 0;
+    width: 100%;
+    height: auto;
+    padding: 30px;
+}
+
+#perfil .tags {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 10px;
+    width: 100%;
+}
+
+#perfil .tags span {
+    display: inline-flex;
+    width: auto;
+    max-width: 100%;
+    white-space: normal;
+    padding: 8px 12px;
+}
+
+/* Pantallas medianas y pequeñas */
+
+@media (max-width: 900px) {
+    #perfil .grid.two {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    #perfil .grid.two > .card {
+        padding: 20px;
+    }
+
+    #perfil .tags span {
+        font-size: 11px;
+        padding: 6px 9px;
+    }
+}
+
 
 /* TARJETAS */
 
