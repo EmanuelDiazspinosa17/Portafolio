@@ -754,3 +754,35 @@ footer a {
     }
 
 }
+
+/* FOTOGRAFÍA DE PRESENTACIÓN */
+
+.hero-art {
+    width: 100%;
+    min-height: 440px;
+    overflow: hidden;
+    position: relative;
+}
+
+.foto-perfil {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 440px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 700px) {
+
+    .hero-art {
+        min-height: 320px;
+    }
+
+    .foto-perfil {
+        min-height: 320px;
+    }
+
+}
