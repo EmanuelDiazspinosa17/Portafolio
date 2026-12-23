@@ -610,3 +610,110 @@ footer a {
         letter-spacing: -1px
     }
 }
+/* ==========================================
+   PERFIL - DISTRIBUCIÓN HORIZONTAL
+   ========================================== */
+
+#perfil .grid.two {
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);;
+
+    gap: 20px;
+
+    width: 100%;
+    max-width: 100%;
+
+    box-sizing: border-box;
+
+}
+
+/* TARJETAS */
+
+#perfil .grid.two > .card {
+
+    width: 100%;
+    min-width: 0;
+
+    height: auto;
+
+    padding: 30px;
+
+    box-sizing: border-box;
+
+}
+
+/* DISTRIBUCIÓN DE CONOCIMIENTOS */
+
+#perfil .tags {
+
+    display: flex;
+
+    flex-direction: row;
+
+    flex-wrap: wrap;
+
+    align-content: flex-start;
+
+    gap: 10px;
+
+    width: 100%;
+
+}
+
+/* ETIQUETAS */
+
+#perfil .tags span {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    width: auto;
+
+    max-width: 100%;
+
+    padding: 8px 12px;
+
+    white-space: normal;
+
+}
+
+/* TABLETAS */
+
+@media (max-width: 900px) {
+
+    #perfil .grid.two {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+/* CELULARES */
+
+@media (max-width: 480px) {
+
+    #perfil .grid.two > .card {
+
+        padding: 20px;
+
+    }
+
+    #perfil .tags {
+
+        gap: 7px;
+
+    }
+
+    #perfil .tags span {
+
+        font-size: 11px;
+
+        padding: 6px 9px;
+
+    }
+
+}
