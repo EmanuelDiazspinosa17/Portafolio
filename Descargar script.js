@@ -1,17 +1,85 @@
+
 const certs = [
-['Análisis Exploratorio de Datos en Python','SENA · 2025','datos','analisis-exploratorio-python.pdf'],
-['Analítica de Datos para Procesos Logísticos','SENA · 2025','datos','analitica-procesos-logisticos.pdf'],
-['Auditoría Informática: Conceptualización','SENA · 2025','datos','auditoria-informatica.pdf'],
-['Habilidades Cognitivas en Matemáticas','SENA · 2025','matematicas','habilidades-matematicas.pdf'],
-['Habilidades para la Vida','SENA · 2025','matematicas','habilidades-vida.pdf'],
-['Curso Internacional de Educación y Ciencia','Universidad de Cartagena · 2024','matematicas','educacion-ciencia.pdf'],
-['Matemáticas Financieras','UdeCataluña · 2026','matematicas','matematicas-financieras.pdf'],
-['AutoCAD 2D','SENA · 2020','tecnica','autocad-2d.pdf'],
-['AutoCAD 3D','SENA · 2020','tecnica','autocad-3d.pdf'],
-['Modelado en 3D con SketchUp','SENA · 2020','tecnica','sketchup.pdf'],
-['Interpretación de Planos Arquitectónicos','SENA · 2019','tecnica','planos-arquitectonicos.pdf'],
-['Códigos y Normas de Soldadura','SENA · 2019','tecnica','normas-soldadura.pdf']
+    [
+        'Análisis Exploratorio de Datos en Python',
+        'SENA · 2025',
+        'datos',
+        'Certificado - Analisis exploratorio de datos en Python.pdf'
+    ],
+    [
+        'Analítica de Datos para Procesos Logísticos',
+        'SENA · 2025',
+        'datos',
+        'Certificado - Analisis de adtos para procesos logisticos.pdf'
+    ],
+    [
+        'Auditoría Informática: Conceptualización',
+        'SENA · 2025',
+        'datos',
+        'Certificado - Auditoria Informatica.pdf'
+    ],
+    [
+        'Power BI',
+        'Formación complementaria',
+        'datos',
+        'Certificado - Power BI.pdf'
+    ],
+    [
+        'Habilidades Cognitivas en Matemáticas',
+        'SENA · 2025',
+        'matematicas',
+        'Certificado - Habilidades cognitivas en matematicas.pdf'
+    ],
+    [
+        'Habilidades para la Vida',
+        'SENA · 2025',
+        'matematicas',
+        'Certificado - Hab. para la vida.pdf'
+    ],
+    [
+        'Educación y Ciencia',
+        'Universidad de Cartagena · 2024',
+        'matematicas',
+        'Certificado - Eduacion y ciencia.pdf'
+    ],
+    [
+        'Divulgación Científica',
+        'Formación complementaria',
+        'matematicas',
+        'Certificado - Divulgacion Cientifia.pdf'
+    ],
+    [
+        'Universidad del Valle',
+        'Certificado académico',
+        'matematicas',
+        'Certificado - Univalle.pdf'
+    ],
+    [
+        'XV Escuela Internacional de Matemáticas',
+        'Certificado académico',
+        'matematicas',
+        'Certificado - XV Escuela de Matematicas.pdf'
+    ],
+    [
+        'CONASIE',
+        'Certificado académico',
+        'matematicas',
+        'Certificado CONASIE.pdf'
+    ],
+    [
+        'Universidad Tecnológica de Pereira',
+        'Certificado académico',
+        'matematicas',
+        'Certificado UTP.pdf'
+    ],
+    [
+        'Técnico en Manejo Ambiental',
+        'SENA',
+        'tecnica',
+        'Certificado - Tec. Manejo Ambiental.pdf'
+    ]
 ];
+
 const grid=document.getElementById('certgrid');
 function render(filter){
  grid.replaceChildren();
