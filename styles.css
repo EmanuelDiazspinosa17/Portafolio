@@ -832,47 +832,54 @@ body {
     transform: translateY(-4px);
 }
 
-/* =================================
-   SECCIÓN DE CONTACTO
-================================= */
-
+/* SECCIÓN DE CONTACTO */
 .contact {
-    background: #eaf2ff !important;
-    padding: 60px 40px;
+    background: linear-gradient(
+        135deg,
+        #263746 0%,
+        #354c60 50%,
+        #496477 100%
+    ) !important;
+
+    padding: 65px 40px;
     border-radius: 20px;
     margin-top: 30px;
+    text-align: center;
 }
 
 /* Título */
 .contact h2 {
-    color: #1e3a5f;
+    color: #ffffff;
 }
 
-/* Texto descriptivo */
+/* Texto */
 .contact p {
-    color: #475569;
+    color: #d5e0e8;
 }
 
-/* Iconos */
+/* Centrar iconos */
 .contact .social-links {
     display: flex;
+    justify-content: center;
     align-items: center;
-    gap: 18px;
+    gap: 22px;
     margin-top: 28px;
 }
 
+/* Iconos */
 .contact .social-links a {
-    width: 48px;
-    height: 48px;
+    width: 52px;
+    height: 52px;
     display: flex;
     align-items: center;
     justify-content: center;
 
-    border: 1px solid #b8cce8;
-    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.30);
+    border-radius: 14px;
 
-    color: #1e3a5f;
-    font-size: 23px;
+    color: #ffffff;
+    font-size: 24px;
     text-decoration: none;
 
     transition: all 0.3s ease;
@@ -880,8 +887,8 @@ body {
 
 /* Efecto al pasar el cursor */
 .contact .social-links a:hover {
-    background: #1e3a5f;
-    color: #ffffff;
-    border-color: #1e3a5f;
+    background: #ffffff;
+    color: #354c60;
     transform: translateY(-4px);
 }
+
