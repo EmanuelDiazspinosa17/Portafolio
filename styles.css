@@ -832,3 +832,31 @@ body {
     transform: translateY(-4px);
 }
 
+/* SECCIÓN DE CONTACTO */
+.contact {
+    background: #eaf2ff;
+    padding: 60px 40px;
+    border-radius: 20px;
+}
+
+/* Título */
+.contact h2 {
+    color: #1e3a5f;
+}
+
+/* Texto */
+.contact p {
+    color: #475569;
+}
+
+/* Iconos de redes sociales */
+.social-links a {
+    color: #1e3a5f;
+    border-color: #b8cce8;
+}
+
+.social-links a:hover {
+    background: #1e3a5f;
+    color: white;
+    border-color: #1e3a5f;
+}
